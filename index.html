@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Automotive Belt &amp; Timing Kit Sourcing Specification Reference | DNK Autoparts</title>
+  <meta name="description" content="Technical reference for automotive aftermarket buyers: PK rib-code decoding, serpentine vs. timing belt selection, timing belt and chain kit scoping, OE cross-reference intake, and sample approval checkpoints from DNK Autoparts.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://fly0pants.github.io/dnk-automotive-belts-spec-hub/">
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0f4c81;
+      --accent-soft: #eff6ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      color: var(--ink);
+      background: var(--bg);
+    }
+    header {
+      background: #0f172a;
+      color: #f8fafc;
+      padding: 2.5rem 1.25rem;
+      border-bottom: 4px solid #2563eb;
+    }
+    .wrap { max-width: 1020px; margin: 0 auto; }
+    header .eyebrow {
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #93c5fd;
+      margin: 0 0 0.5rem;
+    }
+    header h1 { margin: 0 0 0.75rem; font-size: clamp(1.6rem, 3vw, 2.25rem); line-height: 1.25; }
+    header p { margin: 0 0 1.25rem; color: #cbd5e1; max-width: 780px; }
+    nav.top-links { display: flex; flex-wrap: wrap; gap: 0.65rem; }
+    nav.top-links a {
+      color: #ffffff;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.22);
+      padding: 0.45rem 0.9rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    nav.top-links a:hover { background: rgba(37,99,235,0.55); }
+    main { padding: 2rem 1.25rem 3.5rem; }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    h2 { margin-top: 0; font-size: 1.35rem; color: var(--accent); border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; }
+    h3 { font-size: 1.05rem; margin: 1rem 0 0.4rem; }
+    p, li { color: #1e293b; }
+    a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    a:hover { color: #1d4ed8; }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.94rem; }
+    th, td { border: 1px solid var(--border); padding: 0.65rem 0.75rem; text-align: left; vertical-align: top; }
+    th { background: var(--accent-soft); color: var(--ink); font-weight: 600; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 1rem; margin-top: 1rem; }
+    .card {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem;
+      background: #fcfdff;
+    }
+    .card h3 { margin-top: 0; }
+    .note {
+      background: #f1f5f9;
+      border-left: 4px solid var(--accent);
+      padding: 0.85rem 1rem;
+      margin: 1rem 0 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.5rem 1.25rem 2.5rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    code {
+      background: #e2e8f0;
+      padding: 0.1rem 0.35rem;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Automotive Belt & Timing Kit Sourcing Specification Reference",
+    "description": "Technical engineering and B2B procurement reference covering automotive drive belts, timing belt kits, timing chain kits, tensioners, idlers, water pumps, PK part code decoding, OE cross-referencing, and sample approval workflows.",
+    "url": "https://fly0pants.github.io/dnk-automotive-belts-spec-hub/",
+    "inLanguage": "en",
+    "publisher": {
+      "@type": "Organization",
+      "name": "DNK Autoparts",
+      "legalName": "Shanghai Yizhi Trading Co., Ltd.",
+      "url": "https://dnkbelts.com/"
+    },
+    "about": [
+      "Automotive timing belts",
+      "Serpentine multi-rib Poly-V belts",
+      "Timing component kits",
+      "Timing chain kits",
+      "Belt tensioners and idlers",
+      "Automotive water pumps"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <p class="eyebrow">Automotive Aftermarket Procurement &amp; Technical Reference</p>
+      <h1>Automotive Belt, Timing Kit &amp; Drive-Component Specification Hub</h1>
+      <p>Structured buying reference for automotive aftermarket importers, regional distributors, workshop networks, commercial fleets, and private-label programs curated from <a href="https://dnkbelts.com/" style="color:#bfdbfe;">DNK Autoparts</a> (operated by Shanghai Yizhi Trading Co., Ltd., Shanghai, China).</p>
+      <nav class="top-links" aria-label="Primary DNK Autoparts references">
+        <a href="https://dnkbelts.com/">DNK Autoparts Home</a>
+        <a href="https://dnkbelts.com/products">Product Catalogue</a>
+        <a href="https://dnkbelts.com/industries">Aftermarket Programs</a>
+        <a href="https://dnkbelts.com/resources">Technical Buying Guides</a>
+        <a href="https://dnkbelts.com/about">Company Profile</a>
+        <a href="https://dnkbelts.com/contact">Request a Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="families">
+      <h2>1. Automotive Drive-System Product Scope</h2>
+      <p>Before issuing a multi-line aftermarket quotation request, separate accessory-drive belts from synchronized engine timing assemblies and confirm whether the service channel requires individual wear parts or matched kits. Full product lines are maintained in the <a href="https://dnkbelts.com/products">DNK Autoparts Drive-System Product Catalogue</a>.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Product Family</th>
+            <th>Functional Role</th>
+            <th>Core RFQ Inputs</th>
+            <th>Official Reference</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Timing Belt Kits</strong></td>
+            <td>Coordinated service package combining timing belt with matching tensioner and guide components for scheduled interval replacement.</td>
+            <td>Vehicle/engine code, OE kit or component numbers, optional water pump inclusion.</td>
+            <td><a href="https://dnkbelts.com/products/timing-component-kits">Timing Component Kits</a></td>
+          </tr>
+          <tr>
+            <td><strong>Timing Belts</strong></td>
+            <td>Molded-tooth synchronous belts driving camshaft and crankshaft timing behind protective engine covers.</td>
+            <td>OE reference, tooth count, belt width, tooth profile, engine code.</td>
+            <td><a href="https://dnkbelts.com/products/timing-belts">Timing Belts</a></td>
+          </tr>
+          <tr>
+            <td><strong>Serpentine &amp; Multi-Rib Belts</strong></td>
+            <td>External Poly-V / V-ribbed belts transferring accessory-drive power to alternators, A/C compressors, and power-steering pumps.</td>
+            <td>PK code (rib count + effective length), OE part number, routing notes.</td>
+            <td><a href="https://dnkbelts.com/products/multi-rib-belts">Multi-Rib Belts</a></td>
+          </tr>
+          <tr>
+            <td><strong>Tensioners &amp; Idlers</strong></td>
+            <td>Tensioning arms, mechanical/hydraulic tensioners, and guide pulleys matched to belt routing and mounting geometry.</td>
+            <td>OE number, pulley OD/width, bolt offset, mechanical vs. hydraulic mechanism.</td>
+            <td><a href="https://dnkbelts.com/products/tensioners-and-idlers">Tensioners &amp; Idlers</a></td>
+          </tr>
+          <tr>
+            <td><strong>Timing Chain Kits</strong></td>
+            <td>Application-specific engine timing kits pairing timing chains, guide rails, sprockets, and tensioners.</td>
+            <td>Engine family, VIN/model year, full bill of materials (rails, gears, tensioners).</td>
+            <td><a href="https://dnkbelts.com/products/timing-chain-kits">Timing Chain Kits</a></td>
+          </tr>
+          <tr>
+            <td><strong>Automotive Water Pumps</strong></td>
+            <td>Vehicle-specific coolant circulation pumps supplied standalone or paired inside timing service kits.</td>
+            <td>OE number, gasket/O-ring scope, impeller configuration, timing-drive vs. accessory-drive mount.</td>
+            <td><a href="https://dnkbelts.com/products/water-pumps">Water Pumps</a></td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="note">Program fitment and supply scope are verified per application and quotation. Review channel-specific supply structures on the <a href="https://dnkbelts.com/industries">Aftermarket Supply Programs</a> page.</p>
+    </section>
+
+    <section id="identification">
+      <h2>2. Belt Marking &amp; PK Code Identification Reference</h2>
+      <p>Accurate part identification prevents costly interchange mismatches across aftermarket catalogs. For a V-ribbed serpentine belt code such as <code>6PK1003</code>, each segment specifies a measurable geometric attribute:</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Code Segment</th>
+            <th>Example Value</th>
+            <th>Engineering Meaning</th>
+            <th>Verification Check</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Leading integer</td>
+            <td><code>6</code></td>
+            <td>Number of longitudinal V-ribs across the belt width.</td>
+            <td>Match rib count to pulley grooves; check single-sided vs. double-sided (DPK).</td>
+          </tr>
+          <tr>
+            <td>Profile designation</td>
+            <td><code>PK</code></td>
+            <td>Automotive V-ribbed (Poly-V) rib pitch standard.</td>
+            <td>Distinguish PK automotive profiles from industrial PJ/PL or conventional V-belts.</td>
+          </tr>
+          <tr>
+            <td>Length digits</td>
+            <td><code>1003</code></td>
+            <td>Nominal effective length in millimeters (1003 mm).</td>
+            <td>Confirm tensioner take-up range and whether elastic/stretch-fit belt spec applies.</td>
+          </tr>
+        </tbody>
+      </table>
+      <ul>
+        <li><a href="https://dnkbelts.com/resources/automotive-belt-identification-guide">Automotive Belt Markings &amp; Part Numbers: PK Codes Explained</a> — Detailed breakdown of rib counts, profile codes, and manufacturer stamping conventions.</li>
+        <li><a href="https://dnkbelts.com/resources/serpentine-belt-vs-timing-belt">Serpentine Belt vs. Timing Belt: Key Differences</a> — Clear separation of accessory-drive vs. synchronized camshaft timing service requirements.</li>
+        <li><a href="https://dnkbelts.com/resources/timing-belt-vs-timing-chain">Timing Belt vs. Timing Chain for Application RFQs</a> — Scoping timing-drive architecture and bill-of-materials boundaries before quoting.</li>
+        <li><a href="https://dnkbelts.com/resources/timing-belt-kit-guide">Timing Belt Kit Contents Guide</a> — Defining belt, tensioner, idler, hardware, and water-pump inclusions so supplier quotes remain directly comparable.</li>
+      </ul>
+    </section>
+
+    <section id="cross-reference">
+      <h2>3. Traceable OE Cross-Reference &amp; Sample Approval Workflow</h2>
+      <p>High-reliability aftermarket purchasing links vehicle identification, OE interchange review, physical sample sign-off, and repeat-order documentation into a single auditable workflow:</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Step 1: Application &amp; OE Intake</h3>
+          <p>Submit OE numbers, aftermarket reference numbers, vehicle/engine details, physical belt markings, and clear photos before confirming any interchange.</p>
+          <p><a href="https://dnkbelts.com/resources/automotive-belt-cross-reference-guide">Automotive Belt Cross-Reference Request Guide</a></p>
+        </div>
+        <div class="card">
+          <h3>Step 2: Supplier &amp; Quality Review</h3>
+          <p>Audit supplier master data, catalog scope, RFQ-tied inspection documentation, and controlled commercial records before releasing first-order deposits.</p>
+          <p><a href="https://dnkbelts.com/resources/automotive-belt-supplier-evaluation-checklist">Supplier Assessment Checklist</a> | <a href="https://dnkbelts.com/resources/automotive-belt-supplier-onboarding-guide">Supplier Onboarding Guide</a></p>
+        </div>
+        <div class="card">
+          <h3>Step 3: Quality &amp; Sample Baseline</h3>
+          <p>Tie quality records and physical measurements directly to the approved RFQ sample so production batches match the signed-off specification.</p>
+          <p><a href="https://dnkbelts.com/resources/automotive-belt-quality-control-capability">Quality Control Capability</a> | <a href="https://dnkbelts.com/resources/automotive-belt-sample-approval-checklist">Sample Approval Checklist</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="commercial">
+      <h2>4. Private-Label Packaging, Quotation Comparison &amp; Trade Terms</h2>
+      <p>Aftermarket buyers comparing multiple quotations should normalize component scope, marking rules, box/sleeve artwork, Incoterms, and payment assumptions side by side:</p>
+      <ul>
+        <li><a href="https://dnkbelts.com/resources/private-label-automotive-belt-program-checklist">Private-Label Automotive Belt Program Checklist</a> — Belt back-marking, barcode formats, sleeve/box artwork, and sample lock-in steps.</li>
+        <li><a href="https://dnkbelts.com/resources/automotive-belt-packaging-private-label">Automotive Belt Packaging and Private Label</a> — Carton structure, label data hierarchy, and export packing alignment prior to production.</li>
+        <li><a href="https://dnkbelts.com/resources/automotive-belt-quotation-comparison-guide">Automotive Belt Quotation Comparison Guide</a> — Normalizing kit contents, unit price basis, sample charges, and delivery assumptions across bids.</li>
+        <li><a href="https://dnkbelts.com/resources/automotive-belt-trade-delivery-terms">Automotive Belt Trade and Delivery Terms</a> — Clarifying quote validity, order minimums, lead times, Incoterms, and export shipping documents per order.</li>
+        <li><a href="https://dnkbelts.com/resources">Complete DNK Autoparts RFQ Resource Hub</a> — Full index of English technical and procurement documentation.</li>
+      </ul>
+    </section>
+
+    <section id="entity">
+      <h2>5. Verified Operating Entity &amp; Direct RFQ Desk</h2>
+      <p>The reference guides linked on this page are published by <strong>DNK Autoparts</strong>, operated by <strong>Shanghai Yizhi Trading Co., Ltd.</strong> (established January 21, 2014; Shanghai, China), supporting automotive aftermarket wholesale and repeat procurement programs.</p>
+      <ul>
+        <li>Official Website: <a href="https://dnkbelts.com/">https://dnkbelts.com/</a></li>
+        <li>Company &amp; Supplier Onboarding Details: <a href="https://dnkbelts.com/about">https://dnkbelts.com/about</a></li>
+        <li>Communication Address: 2nd Floor, Building 2, No. 238 Chunyu Road, Jiading District, Shanghai, China</li>
+        <li>RFQ &amp; Application Inquiry Desk: <a href="https://dnkbelts.com/contact">https://dnkbelts.com/contact</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Independent technical specification mirror and procurement checklist indexing verified English reference pages on <a href="https://dnkbelts.com/">dnkbelts.com</a>. Specific fitment, MOQ, pricing, packaging, and delivery terms are confirmed solely within written quotations issued via <a href="https://dnkbelts.com/contact">DNK Autoparts</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

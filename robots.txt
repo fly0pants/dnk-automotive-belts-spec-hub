@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fly0pants.github.io/dnk-automotive-belts-spec-hub/sitemap.xml
